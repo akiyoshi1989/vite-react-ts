@@ -1,5 +1,5 @@
-import { DynamicForm } from '../components/form';
 import { getUserFormConfig } from '../form/configs/user-form-configs';
+import { DynamicForm } from '../form/dynamic-form';
 
 const loginFormConfig = getUserFormConfig('user-a');
 

@@ -1,4 +1,4 @@
-import { type FormEvent, useState } from 'react';
+import { type SubmitEvent, useState } from 'react';
 import { getFieldAdapter } from './adapters/field-adapter-registry';
 import type { FormFieldValue, FormValues, UserFormConfig } from './types';
 
@@ -18,7 +18,7 @@ export const DynamicForm = ({ config, onSubmit }: DynamicFormProps) => {
     setValues((previous) => ({ ...previous, [name]: value }));
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
     onSubmit(values);
   };
