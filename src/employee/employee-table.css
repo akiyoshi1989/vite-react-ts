@@ -4,6 +4,10 @@
   text-align: left;
 }
 
+.employee-table tbody tr {
+  position: relative;
+}
+
 .employee-table th,
 .employee-table td {
   border: 1px solid var(--border);

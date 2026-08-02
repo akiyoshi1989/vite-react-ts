@@ -1,15 +1,8 @@
 import { useState } from 'react';
+import { COLUMN_DEFINITIONS, DEFAULT_COLUMN_ORDER } from './column-definitions';
 import { reorderArray } from './reorder-array';
 import type { Employee, EmployeeColumnKey } from './types';
 import './employee-table.css';
-
-const COLUMN_DEFINITIONS: Record<EmployeeColumnKey, { label: string }> = {
-  id: { label: 'ID' },
-  name: { label: '名前' },
-  memo: { label: 'メモ' },
-};
-
-const DEFAULT_COLUMN_ORDER: EmployeeColumnKey[] = ['id', 'name', 'memo'];
 
 type EmployeeColumnDragTableProps = {
   employees: Employee[];
