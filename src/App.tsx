@@ -1,4 +1,4 @@
-import { UserFormPage } from './pages/user-form'
+import { EmployeeTablePage } from './pages/employee-table'
 
 import './App.css'
 
@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      <UserFormPage />
+      <EmployeeTablePage />
     </>
   )
 }
